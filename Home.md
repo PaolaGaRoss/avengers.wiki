@@ -1,4 +1,4 @@
 ## Bienvenidos a la wiki de los avengers
 
-### instalacion
- [instalacion](instalacion)
+### instalación
+ [instalación](instalación)
